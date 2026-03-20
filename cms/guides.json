@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "getting-started",
+    "title": "Getting Started with WasaaChat",
+    "description": "A complete guide to setting up your WasaaChat account and exploring key features.",
+    "content": "## Welcome to WasaaChat!\n\nThis guide will help you get started with WasaaChat in just a few minutes.\n\n### Step 1: Download the App\nDownload WasaaChat from the App Store (iOS) or Google Play (Android).\n\n### Step 2: Create Your Account\n1. Open the app\n2. Enter your phone number\n3. Verify with the code sent via SMS\n4. Set up your profile (name, photo, bio)\n\n### Step 3: Start Chatting\n- Tap the new chat button\n- Select a contact or enter a phone number\n- Start messaging!\n\n### Step 4: Explore Features\n- Try voice and video calls\n- Join or create channels\n- Set up your wallet for payments\n\n### Need Help?\nVisit our Help Center or contact support@wasaachat.com",
+    "category": "Getting Started"
+  },
+  {
+    "slug": "how-to-send-money",
+    "title": "How to Send Money on WasaaChat",
+    "description": "Learn how to send and receive money using WasaaChat Wallet.",
+    "content": "## Sending Money on WasaaChat\n\nSending money on WasaaChat is fast, free, and secure.\n\n### Prerequisites\n- WasaaChat account\n- Verified phone number\n- Wallet set up with a funding source\n\n### Steps to Send Money\n1. Open a chat with the recipient\n2. Tap the wallet icon (or menu > Send Money)\n3. Enter the amount\n4. Add a note (optional)\n5. Review and confirm\n6. Enter your PIN or use biometric authentication\n\n### Money is sent instantly!\n\nThe recipient will receive a notification and the funds will appear in their wallet immediately.\n\n### Security Tips\n- Always verify the recipient before sending\n- Use a strong PIN\n- Enable biometric authentication\n- Don't share your PIN with anyone",
+    "category": "Payments"
+  },
+  {
+    "slug": "setting-up-storefront",
+    "title": "Setting Up Your Storefront",
+    "description": "A step-by-step guide to creating and managing your WasaaChat storefront.",
+    "content": "## Create Your Storefront\n\nTurn your WasaaChat account into a sales channel in minutes.\n\n### Step 1: Enable Commerce\n1. Go to Settings > Business Tools\n2. Select 'Enable Storefront'\n3. Complete business verification\n\n### Step 2: Add Products\n1. Tap 'Add Product'\n2. Upload product photos\n3. Write a description\n4. Set pricing\n5. Add inventory details\n6. Publish\n\n### Step 3: Promote Your Store\n- Share your storefront link\n- Post products in your channel\n- Use WasaaChat Ads to reach new customers\n\n### Step 4: Manage Orders\n- View orders in your Business Dashboard\n- Process payments\n- Update fulfillment status\n- Communicate with customers\n\n### Tips for Success\n- Use high-quality product photos\n- Write clear descriptions\n- Respond quickly to customer inquiries\n- Offer promotions to attract buyers",
+    "category": "Commerce"
+  },
+  {
+    "slug": "growing-your-channel",
+    "title": "Growing Your Channel Audience",
+    "description": "Proven strategies to grow your WasaaChat channel and engage your audience.",
+    "content": "## Grow Your Channel\n\nBuilding a thriving channel takes strategy and consistency.\n\n### Content Strategy\n- Post consistently (daily or weekly schedule)\n- Mix content types (text, images, videos, polls)\n- Share valuable, relevant content\n- Engage with your audience\n\n### Promotion Tactics\n- Share your channel link on social media\n- Collaborate with other creators\n- Use relevant hashtags and tags\n- Run WasaaChat Ads campaigns\n\n### Engagement Tips\n- Ask questions and create polls\n- Respond to comments and messages\n- Host live sessions\n- Share behind-the-scenes content\n\n### Analytics\n- Track views and engagement\n- Identify your best-performing content\n- Understand your audience demographics\n- Adjust strategy based on data\n\n### Monetization\nOnce you reach 1,000 subscribers, you can:\n- Enable channel subscriptions\n- Receive digital gifts\n- Sell exclusive content",
+    "category": "Channels"
+  }
+]

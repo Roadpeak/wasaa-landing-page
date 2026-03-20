@@ -1,0 +1,791 @@
+{
+  "home": {
+    "title": "WasaaChat - One Platform for Messaging, Payments, and Commerce",
+    "description": "Connect, transact, and grow with WasaaChat. The all-in-one platform for messaging, payments, and digital commerce.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "One platform for messaging, payments, and commerce",
+        "subheadline": "Connect, transact, and grow your business—all in one place",
+        "cta": {
+          "label": "Get Started",
+          "link": "/download"
+        },
+        "secondaryCta": {
+          "label": "Explore Features",
+          "link": "/product"
+        }
+      },
+      {
+        "type": "features",
+        "title": "Everything you need in one app",
+        "items": [
+          {
+            "title": "Messaging",
+            "description": "Private and group chats with end-to-end encryption"
+          },
+          {
+            "title": "Voice & Video",
+            "description": "Crystal clear calls with individuals and groups"
+          },
+          {
+            "title": "Payments",
+            "description": "Send and receive money instantly with built-in wallet"
+          },
+          {
+            "title": "Commerce",
+            "description": "Buy and sell products directly within conversations"
+          },
+          {
+            "title": "Channels",
+            "description": "Build communities and broadcast to your audience"
+          },
+          {
+            "title": "Creator Tools",
+            "description": "Monetize your content with subscriptions and tips"
+          }
+        ]
+      },
+      {
+        "type": "content",
+        "title": "Built for everyone",
+        "description": "Whether you're chatting with friends, running a business, or building a creator brand, WasaaChat has the tools you need."
+      },
+      {
+        "type": "cta",
+        "message": "Join millions of users on WasaaChat",
+        "button": {
+          "label": "Download App",
+          "link": "/download"
+        }
+      }
+    ]
+  },
+  "product": {
+    "title": "Product - WasaaChat",
+    "description": "Discover all the features that make WasaaChat the most comprehensive communication and commerce platform.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "A complete platform for digital life",
+        "subheadline": "Everything from messaging to payments to commerce, all seamlessly integrated"
+      },
+      {
+        "type": "features",
+        "title": "Core Features",
+        "items": [
+          {
+            "title": "Messaging",
+            "description": "Secure, fast messaging with rich media support",
+            "link": "/product/messaging"
+          },
+          {
+            "title": "Voice & Video Calls",
+            "description": "High-quality calls with individuals and groups",
+            "link": "/product/calls"
+          },
+          {
+            "title": "Channels & Communities",
+            "description": "Build and manage engaged communities",
+            "link": "/product/channels"
+          },
+          {
+            "title": "Feeds & Discovery",
+            "description": "Discover content and connect with creators",
+            "link": "/product/feeds"
+          },
+          {
+            "title": "Wallet & Payments",
+            "description": "Send money, pay merchants, and manage finances",
+            "link": "/product/wallet"
+          },
+          {
+            "title": "Creator Monetization",
+            "description": "Earn money through subscriptions, tips, and content",
+            "link": "/product/creator"
+          },
+          {
+            "title": "Commerce & Storefronts",
+            "description": "Sell products and services to your audience",
+            "link": "/product/commerce"
+          },
+          {
+            "title": "Advertising Platform",
+            "description": "Reach your target audience with precision",
+            "link": "/product/ads"
+          }
+        ]
+      }
+    ]
+  },
+  "messaging": {
+    "title": "Messaging - WasaaChat",
+    "description": "Fast, secure, and feature-rich messaging for everyone.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Messaging that's fast, secure, and powerful",
+        "subheadline": "Connect with anyone, anywhere, instantly"
+      },
+      {
+        "type": "features",
+        "title": "Messaging Features",
+        "items": [
+          {
+            "title": "Private Chats",
+            "description": "One-to-one conversations with end-to-end encryption"
+          },
+          {
+            "title": "Group Chats",
+            "description": "Chat with up to 200,000 members in a single group"
+          },
+          {
+            "title": "Rich Media",
+            "description": "Send photos, videos, documents, and voice messages"
+          },
+          {
+            "title": "Message Reactions",
+            "description": "React to messages with emojis and custom reactions"
+          },
+          {
+            "title": "Message Forwarding",
+            "description": "Share messages across chats seamlessly"
+          },
+          {
+            "title": "Self-Destructing Messages",
+            "description": "Set messages to automatically delete after being read"
+          }
+        ]
+      },
+      {
+        "type": "content",
+        "title": "Built for privacy",
+        "description": "All messages are encrypted end-to-end. We can't read your messages, and neither can anyone else."
+      }
+    ]
+  },
+  "calls": {
+    "title": "Voice & Video Calls - WasaaChat",
+    "description": "Crystal clear voice and video calls with individuals and groups.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Crystal clear voice and video calls",
+        "subheadline": "Stay connected face-to-face, no matter where you are"
+      },
+      {
+        "type": "features",
+        "title": "Call Features",
+        "items": [
+          {
+            "title": "Voice Calls",
+            "description": "High-quality voice calls with noise cancellation"
+          },
+          {
+            "title": "Video Calls",
+            "description": "HD video calls with screen sharing"
+          },
+          {
+            "title": "Group Calls",
+            "description": "Host calls with up to 1,000 participants"
+          },
+          {
+            "title": "Screen Sharing",
+            "description": "Share your screen during calls for better collaboration"
+          },
+          {
+            "title": "Call Recording",
+            "description": "Record important calls for future reference"
+          },
+          {
+            "title": "Low Data Mode",
+            "description": "Optimize calls for low-bandwidth connections"
+          }
+        ]
+      }
+    ]
+  },
+  "channels": {
+    "title": "Channels & Communities - WasaaChat",
+    "description": "Build and manage engaged communities with powerful channel tools.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Build communities that thrive",
+        "subheadline": "Channels for broadcasting, communities for engagement"
+      },
+      {
+        "type": "features",
+        "title": "Channel Features",
+        "items": [
+          {
+            "title": "Broadcast Channels",
+            "description": "Reach unlimited subscribers with one-way broadcasts"
+          },
+          {
+            "title": "Community Groups",
+            "description": "Create engaged communities with moderation tools"
+          },
+          {
+            "title": "Channel Analytics",
+            "description": "Track views, engagement, and growth metrics"
+          },
+          {
+            "title": "Verification Badges",
+            "description": "Get verified to build trust with your audience"
+          },
+          {
+            "title": "Moderation Tools",
+            "description": "Manage members, remove spam, and enforce rules"
+          },
+          {
+            "title": "Scheduled Posts",
+            "description": "Plan and schedule content in advance"
+          }
+        ]
+      }
+    ]
+  },
+  "feeds": {
+    "title": "Feeds & Discovery - WasaaChat",
+    "description": "Discover content and creators tailored to your interests.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Discover what matters to you",
+        "subheadline": "Personalized feeds with content from creators you love"
+      },
+      {
+        "type": "features",
+        "title": "Discovery Features",
+        "items": [
+          {
+            "title": "Personalized Feed",
+            "description": "Content recommendations based on your interests"
+          },
+          {
+            "title": "Creator Profiles",
+            "description": "Follow your favorite creators and businesses"
+          },
+          {
+            "title": "Trending Content",
+            "description": "Discover what's popular in your region and globally"
+          },
+          {
+            "title": "Topic Tags",
+            "description": "Explore content by category and interest"
+          },
+          {
+            "title": "Save for Later",
+            "description": "Bookmark content to read or watch later"
+          },
+          {
+            "title": "Share & Engage",
+            "description": "Like, comment, and share content with your network"
+          }
+        ]
+      }
+    ]
+  },
+  "wallet": {
+    "title": "Wallet & Payments - WasaaChat",
+    "description": "Send money, pay merchants, and manage your finances—all in one wallet.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Your money, simplified",
+        "subheadline": "Send, receive, and manage money without leaving the app"
+      },
+      {
+        "type": "features",
+        "title": "Wallet Features",
+        "items": [
+          {
+            "title": "Peer-to-Peer Payments",
+            "description": "Send money to anyone instantly, for free"
+          },
+          {
+            "title": "Merchant Payments",
+            "description": "Pay for goods and services with QR codes"
+          },
+          {
+            "title": "Bill Payments",
+            "description": "Pay utilities, subscriptions, and services"
+          },
+          {
+            "title": "Transaction History",
+            "description": "Track all your payments and transfers"
+          },
+          {
+            "title": "Security Features",
+            "description": "PIN, biometric authentication, and fraud protection"
+          },
+          {
+            "title": "Multi-Currency Support",
+            "description": "Hold and exchange multiple currencies"
+          }
+        ]
+      }
+    ]
+  },
+  "creator": {
+    "title": "Creator Monetization - WasaaChat",
+    "description": "Turn your passion into income with powerful monetization tools.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Turn your passion into income",
+        "subheadline": "Monetize your content and grow your creator business"
+      },
+      {
+        "type": "features",
+        "title": "Monetization Features",
+        "items": [
+          {
+            "title": "Channel Subscriptions",
+            "description": "Offer premium content to paying subscribers"
+          },
+          {
+            "title": "Digital Gifting",
+            "description": "Receive tips and gifts from your fans"
+          },
+          {
+            "title": "Paid Content",
+            "description": "Sell exclusive posts, videos, and downloads"
+          },
+          {
+            "title": "Live Stream Earnings",
+            "description": "Earn money during live broadcasts"
+          },
+          {
+            "title": "Creator Analytics",
+            "description": "Track earnings, subscribers, and engagement"
+          },
+          {
+            "title": "Payout Management",
+            "description": "Withdraw earnings to your bank account"
+          }
+        ]
+      }
+    ]
+  },
+  "commerce": {
+    "title": "Commerce & Storefronts - WasaaChat",
+    "description": "Sell products and services directly to your audience.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Your storefront, built-in",
+        "subheadline": "Sell products and services without leaving the platform"
+      },
+      {
+        "type": "features",
+        "title": "Commerce Features",
+        "items": [
+          {
+            "title": "Product Catalog",
+            "description": "Create and manage your product listings"
+          },
+          {
+            "title": "In-Chat Shopping",
+            "description": "Customers can browse and buy within conversations"
+          },
+          {
+            "title": "Order Management",
+            "description": "Track orders, manage inventory, and process refunds"
+          },
+          {
+            "title": "Payment Processing",
+            "description": "Accept payments securely with low fees"
+          },
+          {
+            "title": "Shipping Integration",
+            "description": "Connect with shipping providers for fulfillment"
+          },
+          {
+            "title": "Sales Analytics",
+            "description": "Track revenue, best sellers, and customer behavior"
+          }
+        ]
+      }
+    ]
+  },
+  "ads": {
+    "title": "Advertising Platform - WasaaChat",
+    "description": "Reach your target audience with precision advertising tools.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Reach the right audience",
+        "subheadline": "Advertise where conversations happen"
+      },
+      {
+        "type": "features",
+        "title": "Advertising Features",
+        "items": [
+          {
+            "title": "Targeted Campaigns",
+            "description": "Reach users based on demographics, interests, and behavior"
+          },
+          {
+            "title": "Multiple Ad Formats",
+            "description": "Display, video, sponsored messages, and channel ads"
+          },
+          {
+            "title": "Campaign Management",
+            "description": "Create, launch, and optimize campaigns easily"
+          },
+          {
+            "title": "Real-Time Analytics",
+            "description": "Track impressions, clicks, conversions, and ROI"
+          },
+          {
+            "title": "Budget Control",
+            "description": "Set daily and lifetime budgets with flexible bidding"
+          },
+          {
+            "title": "A/B Testing",
+            "description": "Test different creatives and targeting strategies"
+          }
+        ]
+      }
+    ]
+  },
+  "solutions": {
+    "title": "Solutions - WasaaChat",
+    "description": "WasaaChat solutions for individuals, creators, businesses, and enterprises.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Solutions for every need",
+        "subheadline": "Whether you're an individual, creator, business, or enterprise"
+      },
+      {
+        "type": "features",
+        "title": "Who We Serve",
+        "items": [
+          {
+            "title": "Individuals",
+            "description": "Stay connected with messaging, calls, and payments"
+          },
+          {
+            "title": "Creators",
+            "description": "Build your audience and monetize your content"
+          },
+          {
+            "title": "Businesses",
+            "description": "Engage customers and sell products seamlessly"
+          },
+          {
+            "title": "Advertisers",
+            "description": "Reach your target audience with precision"
+          },
+          {
+            "title": "Enterprises",
+            "description": "Custom solutions with dedicated support and APIs"
+          }
+        ]
+      }
+    ]
+  },
+  "developers": {
+    "title": "Developers - WasaaChat",
+    "description": "Build on WasaaChat with our powerful APIs, SDKs, and developer tools.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Build on WasaaChat",
+        "subheadline": "Powerful APIs and SDKs for developers"
+      },
+      {
+        "type": "features",
+        "title": "Developer Tools",
+        "items": [
+          {
+            "title": "REST API",
+            "description": "Full-featured API for messaging, payments, and commerce"
+          },
+          {
+            "title": "WebSocket API",
+            "description": "Real-time updates and bidirectional communication"
+          },
+          {
+            "title": "SDKs",
+            "description": "Official libraries for JavaScript, Python, Java, and more"
+          },
+          {
+            "title": "Webhooks",
+            "description": "Get notified about events in real-time"
+          },
+          {
+            "title": "Developer Dashboard",
+            "description": "Manage your apps, keys, and integrations"
+          },
+          {
+            "title": "Documentation",
+            "description": "Comprehensive guides and API references"
+          }
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Pricing - WasaaChat",
+    "description": "Simple, transparent pricing for everyone.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Simple, transparent pricing",
+        "subheadline": "Choose the plan that's right for you"
+      },
+      {
+        "type": "content",
+        "title": "Free for Everyone",
+        "description": "Core features like messaging, calls, and payments are completely free."
+      },
+      {
+        "type": "content",
+        "title": "Creator Plans",
+        "description": "Premium features for creators: subscriptions start at $5/month, with low commission rates."
+      },
+      {
+        "type": "content",
+        "title": "Business Plans",
+        "description": "Advanced tools for businesses: starting at $20/month with commerce features."
+      },
+      {
+        "type": "content",
+        "title": "Enterprise Solutions",
+        "description": "Custom pricing for large organizations with dedicated support."
+      }
+    ]
+  },
+  "resources": {
+    "title": "Resources - WasaaChat",
+    "description": "Helpful resources, guides, and support documentation.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Resources to help you succeed",
+        "subheadline": "Guides, tutorials, case studies, and support"
+      },
+      {
+        "type": "features",
+        "title": "What You'll Find",
+        "items": [
+          {
+            "title": "Help Center",
+            "description": "FAQs and support articles"
+          },
+          {
+            "title": "Blog",
+            "description": "Latest news, updates, and insights",
+            "link": "/resources/blog"
+          },
+          {
+            "title": "Guides",
+            "description": "Step-by-step tutorials",
+            "link": "/resources/guides"
+          },
+          {
+            "title": "Case Studies",
+            "description": "Success stories from our users",
+            "link": "/resources/case-studies"
+          }
+        ]
+      }
+    ]
+  },
+  "company": {
+    "title": "Company - WasaaChat",
+    "description": "Learn more about WasaaChat and our mission.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "About WasaaChat",
+        "subheadline": "Our mission is to connect the world through communication and commerce"
+      },
+      {
+        "type": "features",
+        "title": "Learn More",
+        "items": [
+          {
+            "title": "About Us",
+            "description": "Our story and mission",
+            "link": "/company/about"
+          },
+          {
+            "title": "Careers",
+            "description": "Join our team",
+            "link": "/company/careers"
+          },
+          {
+            "title": "Press",
+            "description": "Media resources and news",
+            "link": "/company/press"
+          },
+          {
+            "title": "Partners",
+            "description": "Become a partner",
+            "link": "/company/partners"
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "title": "About Us - WasaaChat",
+    "description": "Learn about WasaaChat's mission and vision.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Connecting the world",
+        "subheadline": "Our mission is to make communication and commerce accessible to everyone"
+      },
+      {
+        "type": "content",
+        "title": "Our Story",
+        "description": "WasaaChat started with a simple idea: what if one platform could handle all your digital needs? Today, millions of users trust WasaaChat for messaging, payments, and commerce."
+      },
+      {
+        "type": "content",
+        "title": "Our Values",
+        "description": "Privacy, security, and user empowerment drive everything we do."
+      }
+    ]
+  },
+  "careers": {
+    "title": "Careers - WasaaChat",
+    "description": "Join the WasaaChat team and help shape the future.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Join our team",
+        "subheadline": "Help us build the future of communication and commerce"
+      },
+      {
+        "type": "content",
+        "title": "Why Work at WasaaChat",
+        "description": "Competitive salaries, remote work, and the opportunity to impact millions of users globally."
+      }
+    ]
+  },
+  "press": {
+    "title": "Press - WasaaChat",
+    "description": "Media resources, press releases, and brand assets.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Press & Media",
+        "subheadline": "The latest news and brand resources"
+      },
+      {
+        "type": "content",
+        "title": "Media Contact",
+        "description": "For press inquiries, contact press@wasaachat.com"
+      }
+    ]
+  },
+  "partners": {
+    "title": "Partners - WasaaChat",
+    "description": "Partner with WasaaChat to grow your business.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Become a partner",
+        "subheadline": "Grow your business with WasaaChat"
+      },
+      {
+        "type": "content",
+        "title": "Partnership Opportunities",
+        "description": "We work with payment providers, commerce platforms, and technology partners globally."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of Service - WasaaChat",
+    "description": "WasaaChat Terms of Service",
+    "sections": [
+      {
+        "type": "content",
+        "title": "Terms of Service",
+        "description": "By using WasaaChat, you agree to our terms and conditions. [Full legal text would go here]"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy Policy - WasaaChat",
+    "description": "How we protect your data and privacy.",
+    "sections": [
+      {
+        "type": "content",
+        "title": "Privacy Policy",
+        "description": "Your privacy is important to us. We use end-to-end encryption and never sell your data. [Full privacy policy would go here]"
+      }
+    ]
+  },
+  "cookies": {
+    "title": "Cookie Policy - WasaaChat",
+    "description": "How we use cookies on our website.",
+    "sections": [
+      {
+        "type": "content",
+        "title": "Cookie Policy",
+        "description": "We use cookies to improve your experience. [Full cookie policy would go here]"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact Us - WasaaChat",
+    "description": "Get in touch with WasaaChat support.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Get in touch",
+        "subheadline": "We're here to help"
+      },
+      {
+        "type": "content",
+        "title": "Contact Options",
+        "description": "Email: support@wasaachat.com | Help Center: help.wasaachat.com"
+      }
+    ]
+  },
+  "download": {
+    "title": "Download WasaaChat",
+    "description": "Download WasaaChat for iOS, Android, Windows, Mac, and Web.",
+    "sections": [
+      {
+        "type": "hero",
+        "headline": "Download WasaaChat",
+        "subheadline": "Available on all your devices"
+      },
+      {
+        "type": "features",
+        "title": "Get the App",
+        "items": [
+          {
+            "title": "iOS",
+            "description": "Download from App Store"
+          },
+          {
+            "title": "Android",
+            "description": "Download from Google Play"
+          },
+          {
+            "title": "Windows",
+            "description": "Download for Windows PC"
+          },
+          {
+            "title": "Mac",
+            "description": "Download for macOS"
+          },
+          {
+            "title": "Web",
+            "description": "Use WasaaChat in your browser"
+          }
+        ]
+      }
+    ]
+  }
+}

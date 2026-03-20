@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# WasaaChat Website
+
+A modern, CMS-driven marketing website for WasaaChat built with Next.js, TypeScript, and Tailwind CSS.
+
+## Features
+
+- **CMS-Driven Content**: All page content managed through JSON files in `/cms` directory
+- **Modern Stack**: Next.js 15 with App Router, TypeScript, and Tailwind CSS
+- **Responsive Design**: Mobile-first approach with full responsive layouts
+- **SEO Optimized**: Dynamic metadata, OpenGraph tags, and semantic HTML
+- **Performance**: Server Components, optimized images, and code splitting
+- **Type Safe**: Full TypeScript support with proper type definitions
+
+## Project Structure
+
+```
+wasaa-chat-web/
+├── app/                      # Next.js App Router pages
+│   ├── product/             # Product feature pages
+│   ├── resources/           # Blog, guides, case studies
+│   ├── company/             # Company pages
+│   ├── legal/               # Legal pages
+│   └── ...
+├── components/              # Reusable React components
+│   ├── Hero.tsx
+│   ├── FeatureGrid.tsx
+│   ├── Navbar.tsx
+│   ├── Footer.tsx
+│   └── ...
+├── cms/                     # CMS content files
+│   ├── pages.json
+│   ├── navigation.json
+│   ├── blog.json
+│   ├── guides.json
+│   └── case-studies.json
+├── lib/                     # Utilities and services
+│   ├── cms.ts              # CMS data access layer
+│   └── utils.ts
+└── types/                   # TypeScript type definitions
+    └── cms.ts
+```
 
 ## Getting Started
 
-First, run the development server:
+### Development
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Build for production:
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+Start production server:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Content Management
 
-## Deploy on Vercel
+All content is managed through JSON files in the `/cms` directory.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Section Types
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Available section types in page content:
+
+- `hero`: Hero section with headline, subheadline, and CTAs
+- `features`: Grid of features with title, description, and optional links
+- `content`: Simple content block with title and description
+- `cta`: Call-to-action section with message and button
+
+## Deployment
+
+### Vercel (Recommended)
+
+1. Push your code to GitHub
+2. Import the project in Vercel
+3. Configure environment variables
+4. Deploy
+
+The project is optimized for Vercel deployment with automatic builds and global CDN.
+
+## Tech Stack
+
+- **Framework**: Next.js 15
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **Deployment**: Vercel (recommended)

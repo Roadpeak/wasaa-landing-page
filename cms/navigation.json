@@ -1,0 +1,99 @@
+{
+  "main": [
+    {
+      "label": "Explore Wasaa",
+      "href": "/"
+    },
+    {
+      "label": "Product",
+      "href": "/product",
+      "children": [
+        { "label": "Messaging", "href": "/product/messaging" },
+        { "label": "Voice & Video", "href": "/product/calls" },
+        { "label": "Channels", "href": "/product/channels" },
+        { "label": "Feeds", "href": "/product/feeds" },
+        { "label": "Wallet", "href": "/product/wallet" },
+        { "label": "Creator Tools", "href": "/product/creator" },
+        { "label": "Commerce", "href": "/product/commerce" },
+        { "label": "Advertising", "href": "/product/ads" }
+      ]
+    },
+    {
+      "label": "Solutions",
+      "href": "/solutions"
+    },
+    {
+      "label": "Developers",
+      "href": "/developers"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing"
+    },
+    {
+      "label": "Resources",
+      "href": "/resources",
+      "children": [
+        { "label": "Blog", "href": "/resources/blog" },
+        { "label": "Guides", "href": "/resources/guides" },
+        { "label": "Case Studies", "href": "/resources/case-studies" }
+      ]
+    },
+    {
+      "label": "Company",
+      "href": "/company",
+      "children": [
+        { "label": "About", "href": "/company/about" },
+        { "label": "Careers", "href": "/company/careers" },
+        { "label": "Press", "href": "/company/press" },
+        { "label": "Partners", "href": "/company/partners" }
+      ]
+    }
+  ],
+  "footer": [
+    {
+      "title": "Product",
+      "links": [
+        { "label": "Messaging", "href": "/product/messaging" },
+        { "label": "Calls", "href": "/product/calls" },
+        { "label": "Wallet", "href": "/product/wallet" },
+        { "label": "Commerce", "href": "/product/commerce" }
+      ]
+    },
+    {
+      "title": "Solutions",
+      "links": [
+        { "label": "For Individuals", "href": "/solutions#individuals" },
+        { "label": "For Creators", "href": "/solutions#creators" },
+        { "label": "For Businesses", "href": "/solutions#businesses" },
+        { "label": "For Enterprises", "href": "/solutions#enterprises" }
+      ]
+    },
+    {
+      "title": "Company",
+      "links": [
+        { "label": "About", "href": "/company/about" },
+        { "label": "Careers", "href": "/company/careers" },
+        { "label": "Press", "href": "/company/press" },
+        { "label": "Partners", "href": "/company/partners" }
+      ]
+    },
+    {
+      "title": "Resources",
+      "links": [
+        { "label": "Blog", "href": "/resources/blog" },
+        { "label": "Guides", "href": "/resources/guides" },
+        { "label": "Developers", "href": "/developers" },
+        { "label": "Contact", "href": "/contact" }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        { "label": "Terms", "href": "/legal/terms" },
+        { "label": "Privacy", "href": "/legal/privacy" },
+        { "label": "Cookies", "href": "/legal/cookies" }
+      ]
+    }
+  ]
+}
